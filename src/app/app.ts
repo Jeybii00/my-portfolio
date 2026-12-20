@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Skills } from './skills/skills';
+import { CommonModule } from '@angular/common';
+import { About } from './about/about';
+import { Projects } from './projects/projects';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [CommonModule, Skills, About, Projects],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

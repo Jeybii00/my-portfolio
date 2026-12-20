@@ -1,0 +1,22 @@
+<section class="skills-section" id="skills">
+  <div class="dark-section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-list">
+        <div
+          class="skills-badge"
+          *ngFor="let skills of skills"
+          [ngStyle]="{
+            'background-color': skills.color,
+            color: skills.textColor || '#ffffff',
+          }"
+        >
+          <span class="skills-name">
+            {{ skills.name }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

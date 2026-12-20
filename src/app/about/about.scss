@@ -1,0 +1,136 @@
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5rem auto;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+
+  .about-wrapper {
+    display: block;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      height: 50px;
+      width: 50px;
+      padding: 2rem 0.7rem;
+      margin: 0 auto;
+      display: relative;
+      background: none;
+    }
+
+    p {
+      width: 70%;
+      font-size: clamp(1rem, 0.925rem + 0.25vw, 1.5rem);
+      justify-content: center;
+      font-family: 'Courier New', Courier, monospace;
+      margin: auto;
+    }
+
+    h1 {
+      text-shadow: 5px 2px rgba(254, 251, 254, 0.4);
+      font-size: clamp(5rem, 0.925rem + 0.25vw, 1.125rem);
+      margin: 0;
+      letter-spacing: 5px;
+    }
+  }
+}
+
+// animated text
+.animation-text {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+
+  span {
+    position: relative;
+  }
+
+  span::before {
+    content: 'IT Support';
+    color: #2a86ff;
+    animation: words 20s infinite;
+  }
+
+  span::after {
+    content: '';
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    right: -8px;
+    background-color: #315162;
+    border-left: 2px solid #fff;
+    animation:
+      cursor 0.8s infinite,
+      typing 20s steps(10) infinite;
+  }
+}
+
+// text animation
+@keyframes cursor {
+  to {
+    border-left: 2px solid #2a86ff;
+  }
+}
+
+@keyframes words {
+  0%,
+  20% {
+    content: 'IT Specialist';
+  }
+
+  21%,
+  40% {
+    content: 'Developer';
+  }
+
+  41%,
+  60% {
+    content: 'IT Specialist';
+  }
+
+  61%,
+  80% {
+    content: 'Developer';
+  }
+}
+
+@keyframes typing {
+  10%,
+  15%,
+  30%,
+  35%,
+  50%,
+  55%,
+  70%,
+  75%,
+  90%,
+  95% {
+    width: 0;
+  }
+
+  5%,
+  20%,
+  25%,
+  40%,
+  45%,
+  60%,
+  80%,
+  85% {
+    width: calc(100% + 8px);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  p {
+    text-align: justify;
+  }
+}
+
+@media screen and (max-width: 360) {
+  p {
+    text-align: justify;
+  }
+}
