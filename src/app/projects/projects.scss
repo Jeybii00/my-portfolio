@@ -7,7 +7,7 @@
 .projects {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
+  justify-content: space-between;
 }
 
 .project {
@@ -26,6 +26,7 @@
 
 .skills {
   margin-left: -0.25rem;
+
   h4 {
     font-size: 0.75rem;
     color: #e3e3e3;

@@ -13,9 +13,9 @@ body {
 }
 
 body {
-  background-color: #315162;
+  background-color: #6b6e6f;
   font-family: 'Monserrat', sans-serif;
-  color: #f2f2f2;
+  color: #fbfaf3;
 }
 
 h1,
@@ -36,7 +36,7 @@ h2 {
 }
 
 h3 {
-  font-size: 1.25rem;
+  font-size: 1.75rem;
   color: #9dc4df;
   margin: 0.25rem 0;
 }
@@ -54,11 +54,16 @@ p {
 a {
   transition: all 300ms ease;
   font-family: 'Staatliches', sans-serif;
+  color: #f2f2f2;
 }
 
 .dark-section {
-  background-color: #21343c;
+  background: rgba(33, 52, 60, 0.82);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(3.3px);
+  -webkit-backdrop-filter: blur(3.3px);
+  border: 1px solid rgba(33, 52, 60, 1);
   padding: 2rem;
   margin: 3rem 0;
-  border-radius: 10px;
 }

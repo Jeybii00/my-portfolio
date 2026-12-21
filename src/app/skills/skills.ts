@@ -38,6 +38,6 @@ export class Skills {
     { name: 'Photoshop', color: '#673ab7' },
 
     { name: 'BOOTSTRAP', color: '#dc0035' },
-    { name: 'MySQL', color: '#80df29', textColor: '#18300a' },
+    { name: 'MySQL', color: '#278c38' },
   ];
 }
